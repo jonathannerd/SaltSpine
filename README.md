@@ -16,4 +16,3 @@ A single-player action roguelike built in C++20 and raylib 6.0. Survive a shipwr
 2. **Build and launch:**
    - **macOS / Linux:** Run `./run.sh` from the folder (requires a C++20 compiler, CMake 3.20+, and Git; raylib 6.0 is fetched automatically if not installed). On macOS, you can then open **build/Saltspine.app** directly.
    - **Windows:** Configure and build with CMake and Visual Studio (`cmake -S . -B build -A x64 && cmake --build build --config Release --parallel`), then run `build\bin\saltspine.exe`.
-   - Pre-built binaries (if published) are available on the [Releases](https://github.com/jonathannerd/SaltSpine/releases) page.
